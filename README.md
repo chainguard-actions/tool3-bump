@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v1.5.0 | [`v1.5.0`](https://github.com/chainguard-actions/tool3-bump/tree/v1.5.0) | [`74a3081`](https://github.com/tool3/bump/commit/74a3081551fa5b495d285042223268a9b5210fc1) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v1.5.0 | [`v1.5.0`](https://github.com/chainguard-actions/tool3-bump/tree/v1.5.0) | [`74a3081`](https://github.com/tool3/bump/commit/74a3081551fa5b495d285042223268a9b5210fc1) | [`HARDENING.md`](https://github.com/chainguard-actions/tool3-bump/blob/v1.5.0/HARDENING.md) |
 
 ## Privacy
 
